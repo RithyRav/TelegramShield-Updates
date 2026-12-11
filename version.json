@@ -1,5 +1,5 @@
 {
   "version": "1.0.10",
-  "description": "- បន្ថែមមុខងារ Deep Scan សម្រាប់ឯកសារ PDF, XLSX, DOCX និង ZIP\n- ភ្ជាប់ម៉ាស៊ីនស្កេន Windows Defender CLI ដោយស្វ័យប្រវត្តិ\n- បង្ហាញ Progress Bar ពេលទាញយក Update និងស្កេន Right-Click",
+  "description": "- បន្ថែមមុខងារ Deep Scan សម្រាប់ PDF, XLSX, DOCX\n- ភ្ជាប់ម៉ាស៊ីនស្កេន Windows Defender",
   "download_url": "https://github.com/RithyRav/TelegramShield-Updates/releases/download/v1.0.10/TelegramShield_Setup_v1.0.10.exe"
 }
